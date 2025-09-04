@@ -5,25 +5,26 @@ package se.jensen.meiying.oop;
 public class BankAccount {
     private int accountNumber;
     private double balance;
+
     public BankAccount(int accountNumber) {
         this.accountNumber = accountNumber;
         this.balance = 0;
     }
 
     public void deposit(double amount) {
-        if(amount > 0) {
+        if (amount > 0) {
             balance += amount;
             System.out.println("Deposited: " + amount);
-        }else {
+        } else {
             System.out.println("Deposit amount must be positive!");
         }
     }
 
     public void withdraw(double amount) {
-        if(amount > 0 && balance >= amount) {
+        if (amount > 0 && balance >= amount) {
             balance -= amount;
             System.out.println("Withdrawn: " + amount);
-        }else {
+        } else {
             System.out.println("Insufficient funds or invalid amount!");
         }
     }

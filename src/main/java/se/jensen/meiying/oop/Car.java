@@ -11,36 +11,36 @@ public class Car {
     }
 
     public void accelerate(int acceleration) {
-      if(started == true) {
-         speed += acceleration;
-          System.out.println("Current speed: " + speed);
-      }else {
-          System.out.println("Bilen måste startas först");
-      }
+        if (started == true) {
+            speed += acceleration;
+            System.out.println("Current speed: " + speed);
+        } else {
+            System.out.println("Bilen måste startas först");
+        }
     }
 
     public int getSpeed() {
-     return speed;
+        return speed;
     }
 
     public void stop() {
         // started = false;
-       // speed = 0;
+        // speed = 0;
 
-       boolean isMoving =  isMoving();
-        if(isMoving) {
+        boolean isMoving = isMoving();
+        if (isMoving) {
             speed = 0;
             started = false;
             System.out.println("Car has stopped now.");
-        }else {
+        } else {
             System.out.println("Car has already stopped.");
         }
     }
 
     private boolean isMoving() {
-        if(speed > 0) {
+        if (speed > 0) {
             return true;
-        }else {
+        } else {
             return false;
         }
     }

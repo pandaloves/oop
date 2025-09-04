@@ -9,7 +9,7 @@ public class SwitchExercise {
         Random random = new Random();
         int hour = random.nextInt(6) + 1;
 
-        switch(hour) {
+        switch (hour) {
             case 1:
                 System.out.println("13: 00");
                 break;
